@@ -54,7 +54,7 @@ export default function SearchLocation(props) {
       onClick={handleClick}
       className="sm:pl-6 sm:pr-2 md:pr-2 lg:pr-6 flex-1 relative cursor-pointer"
     >
-      <p className="text-sm font-medium">Địa điểm</p>
+      <p className="text-sm font-medium">ĐỊA ĐIỂM</p>
 
       <Input
         ref={inputRef}

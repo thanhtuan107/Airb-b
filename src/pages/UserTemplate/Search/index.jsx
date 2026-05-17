@@ -27,16 +27,16 @@ export default function Search(props) {
           <SearchLocation open={open} setOpen={setOpen} />
 
           <div className="sm:p-1 md:px-2 custom-900:px-4 lg:px-6 sm:border-x">
-            <p className="text-sm font-medium">Nhận phòng</p>
+            <p className="text-sm font-medium">NHẬN PHÒNG</p>
             <p className="text-gray-500 sm:text-xs">Thêm ngày</p>
           </div>
           <div className="sm:p-1 md:px-2 custom-900:px-4 lg:px-6 sm:border-x">
-            <p className="text-sm font-medium">Trả phòng</p>
+            <p className="text-sm font-medium">TRẢ PHÒNG</p>
             <p className="text-gray-500 sm:text-xs">Thêm ngày</p>
           </div>
           <div className="sm:px-2 sm:w-2/5 md:px-2 custom-900:px-4 lg:px-6 flex flex-1 gap-5 justify-between items-center">
             <div>
-              <p className="text-sm font-medium">Khách</p>
+              <p className="text-sm font-medium">KHÁCH</p>
               <p className="text-gray-500 sm:text-xs">Thêm khách</p>
             </div>
             <div

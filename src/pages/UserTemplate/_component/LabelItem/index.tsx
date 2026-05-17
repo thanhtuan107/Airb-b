@@ -1,6 +1,14 @@
 import React from "react";
 
-const LabelItem = (props) => {
+interface LabelItemProps {
+  label?: React.ReactNode;
+  value?: React.ReactNode;
+  flexDicuration?: string;
+  classNameValue?: string;
+  classNameLabel?: string;
+}
+
+const LabelItem: React.FC<LabelItemProps> = (props) => {
   const { label, value, flexDicuration, classNameValue, classNameLabel } =
     props;
   return (
@@ -8,7 +16,7 @@ const LabelItem = (props) => {
       <div className={classNameLabel}>{label}</div>
       <div className={classNameValue}>{value}</div>
     </div>
-  );
+  ); 
 };
 
 export default LabelItem;

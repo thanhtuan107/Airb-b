@@ -18,7 +18,7 @@ export default function Footer() {
         </ul>
 
         <p className="text-color-text text-sm md:text-base text-center md:text-left">
-          © 2025 Airbnb, Inc.
+          © 2026 Airbnb, Inc.
         </p>
 
         <div className="flex gap-5 items-center">

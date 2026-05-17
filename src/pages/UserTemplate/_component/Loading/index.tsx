@@ -1,7 +1,12 @@
+
 import React, { useEffect } from "react";
 import { createPortal } from "react-dom";
 
-const Loading = (props) => {
+interface LoadingProps {
+  open: boolean;
+}
+
+const Loading = (props: LoadingProps) => {
   const { open } = props;
 
   useEffect(() => {

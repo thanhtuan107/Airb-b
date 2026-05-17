@@ -2,7 +2,6 @@ import { Outlet } from "react-router-dom";
 import Header from "./_component/Header";
 import Footer from "./_component/Footer";
 import { ToastContainer } from "react-toastify";
-import ChatBox from "./ChatBox";
 import Cookies from "js-cookie";
 import { decodeJWT } from "../../utils";
 import { useDispatch, useSelector } from "react-redux";
@@ -28,7 +27,6 @@ export default function UserTemplate() {
       <Header />
       <Outlet />
       {/* <SimpleMap></SimpleMap> */}
-      <ChatBox />
       <Footer />
     </div>
   );
